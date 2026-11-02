@@ -35,6 +35,8 @@ from fastapi.responses import JSONResponse
 from pipeline.core import RunContext
 from pipeline.modules.space_time_scan import SpaceTimeScanModule
 
+import utils.transport
+import utils.session
 MODULES = {"space_time_scan": SpaceTimeScanModule()}
 
 REQUIRED_COLUMNS = {
